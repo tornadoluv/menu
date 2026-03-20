@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tornado.luv</title>
+    <link rel="icon" type="image/x-icon" href="bart insta.jpeg">
+    <style>
+        /* 1. RESET BASE */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* 2. STILE DEL BODY */
+        body {
+            font-family: 'Courier New', Courier, monospace; /* Font monospace coerente */
+            background-color: #ffffff; /* Sfondo bianco */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px; /* Spazio ai lati su schermi molto piccoli */
+        }
+
+        /* 3. CONTENITORE PRINCIPALE */
+        .main-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* Centra header e nav orizzontalmente */
+            width: 100%;
+            max-width: 400px; /* Larghezza massima del blocco */
+        }
+
+        /* 4. STILE HEADER (Profilo) */
+        .profile-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 30px; /* Spazio tra profilo e bottoni */
+            text-align: center;
+        }
+
+        .profile-pic {
+            width: 96px;  /* Dimensioni immagine */
+            height: 96px;
+            border-radius: 50%; /* Rende l'immagine tonda */
+            object-fit: cover; /* Assicura che la foto non si deformi */
+            border: 2px solid #000000; /* Opzionale: bordino nero */
+            margin-bottom: 15px;
+        }
+
+        .profile-name {
+            font-size: 18px;
+            font-weight: bold;
+            color: #000000;
+            text-transform: lowercase; /* Mantiene lo stile minuscolo */
+        }
+
+        /* 5. CONTENITORE DEL MENU (NAV) */
+        .menu-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            width: 100%; /* Prende tutta la larghezza del main-container */
+        }
+
+        /* 6. STILE DEI BOTTONI (LINK) */
+        .menu-link {
+            display: block;
+            background-color: #000000;
+            color: #ffffff;
+            text-decoration: none;
+            text-align: center;
+            padding: 15px 20px;
+            font-size: 14px;
+            text-transform: lowercase;
+            border-radius: 4px;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        /* 7. EFFETTI HOVER E ACTIVE */
+        .menu-link:hover {
+            background-color: #333333;
+            transform: translateY(-2px);
+        }
+
+        .menu-link:active {
+            transform: translateY(0);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+
+        <header class="profile-header">
+            <img src="bart insta.jpeg" alt="Foto Profilo" class="profile-pic">
+            
+            <h1 class="profile-name">@tornado.luv</h1>
+        </header>
+
+        <nav class="menu-container">
+            <a href="https://www.instagram.com/tornado.luv" target="_blank" class="menu-link">
+                instagram
+            </a>
+
+            <a href="https://www.tiktok.com/@tornad0.sell?_r=1&_t=ZN-94qwMrTb8h4" target="_blank" class="menu-link">
+                tiktok
+            </a>
+
+            <a href="https://www.vinted.it/member/71615569" target="_blank" class="menu-link">
+                vinted (EU only)
+            </a>
+        </nav>
+
+    </div>
+
+</body>
+</html>
