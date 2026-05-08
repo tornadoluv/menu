@@ -6,48 +6,48 @@
     <title>tornado.luv</title>
     <link rel="icon" type="image/x-icon" href="bart insta.jpeg">
     <style>
-        /* 1. RESET BASE */
-        * {
+       
+         {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
 
-        /* 2. STILE DEL BODY */
+      
         body {
-            font-family: 'Courier New', Courier, monospace; /* Font monospace coerente */
-            background-color: #ffffff; /* Sfondo bianco */
+            font-family: 'Courier New', Courier, monospace; 
+            background-color: #ffffff;
             display: flex;
             justify-content: center;
             align-items: center;
             min-height: 100vh;
-            padding: 20px; /* Spazio ai lati su schermi molto piccoli */
+            padding: 20px; 
         }
 
-        /* 3. CONTENITORE PRINCIPALE */
+       
         .main-container {
             display: flex;
             flex-direction: column;
-            align-items: center; /* Centra header e nav orizzontalmente */
+            align-items: center; 
             width: 100%;
-            max-width: 400px; /* Larghezza massima del blocco */
+            max-width: 400px; 
         }
 
-        /* 4. STILE HEADER (Profilo) */
+       
         .profile-header {
             display: flex;
             flex-direction: column;
             align-items: center;
-            margin-bottom: 30px; /* Spazio tra profilo e bottoni */
+            margin-bottom: 30px; 
             text-align: center;
         }
 
         .profile-pic {
-            width: 96px;  /* Dimensioni immagine */
+            width: 96px; 
             height: 96px;
-            border-radius: 50%; /* Rende l'immagine tonda */
-            object-fit: cover; /* Assicura che la foto non si deformi */
-            border: 2px solid #000000; /* Opzionale: bordino nero */
+            border-radius: 50%; 
+            object-fit: cover;
+            border: 2px solid #000000; 
             margin-bottom: 15px;
         }
 
@@ -55,18 +55,18 @@
             font-size: 18px;
             font-weight: bold;
             color: #000000;
-            text-transform: lowercase; /* Mantiene lo stile minuscolo */
+            text-transform: lowercase; 
         }
 
-        /* 5. CONTENITORE DEL MENU (NAV) */
+       
         .menu-container {
             display: flex;
             flex-direction: column;
             gap: 15px;
-            width: 100%; /* Prende tutta la larghezza del main-container */
+            width: 100%; 
         }
 
-        /* 6. STILE DEI BOTTONI (LINK) */
+       
         .menu-link {
             display: block;
             background-color: #000000;
@@ -80,7 +80,7 @@
             transition: background-color 0.3s ease, transform 0.2s ease;
         }
 
-        /* 7. EFFETTI HOVER E ACTIVE */
+      
         .menu-link:hover {
             background-color: #333333;
             transform: translateY(-2px);
